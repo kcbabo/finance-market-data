@@ -1,0 +1,16 @@
+name: finance-market-data
+framework: fastmcp-python
+version: 0.1.0
+description: Public and licensed commodity market data including pricing, futures curves, supply chain events, and trend analysis
+author: kcbabo
+email: keith@solo.io
+secrets:
+    local:
+        enabled: false
+        provider: env
+        file: .env.local
+runtimeHint: python
+runtimeArgs:
+    - src/main.py
+created_at: 2026-02-17T09:28:15.437375-05:00
+updated_at: 2026-02-17T09:28:15.45823-05:00
